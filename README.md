@@ -1,11 +1,11 @@
 <div align="center">
 
-<picture><source media="(prefers-color-scheme: light)" srcset="./assets/header-light.svg" /><img src="./assets/header.svg" alt="Jaideep Gupta: Tableau Developer, Analytics Engineering. 4+ years of BI across healthcare, real estate, ed-tech and enterprise." width="100%" /></picture>
+<picture><source media="(prefers-color-scheme: light)" srcset="./assets/header-light.svg" /><img src="./assets/header.svg" alt="Jaideep Gupta: Tableau Developer and Analytics Engineer. 4+ years of BI across healthcare, pharma, real estate and ed-tech." width="100%" /></picture>
 
 <a href="Jaideep_Gupta_CV.pdf"><img alt="Download PDF CV" src="https://img.shields.io/badge/Download%20PDF%20CV-238636?style=for-the-badge&logo=adobeacrobatreader&logoColor=white" /></a>
 <a href="https://www.linkedin.com/in/guptajaideep"><img alt="LinkedIn" src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" /></a>
 <a href="https://github.com/Jaideepgupta"><img alt="GitHub" src="https://img.shields.io/badge/GitHub-24292F?style=for-the-badge&logo=github&logoColor=white" /></a>
-<a href="https://codebasics.io/portfolio/Jaideep-Gupta"><img alt="Portfolio" src="https://img.shields.io/badge/Portfolio-6E40C9?style=for-the-badge&logo=googlechrome&logoColor=white" /></a>
+<a href="https://jaideepgupta.github.io/portfolio/"><img alt="Portfolio" src="https://img.shields.io/badge/Portfolio-6E40C9?style=for-the-badge&logo=googlechrome&logoColor=white" /></a>
 <a href="mailto:jaideepg.jg@gmail.com"><img alt="Email" src="https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white" /></a>
 
 </div>
@@ -15,7 +15,7 @@
 <picture><source media="(prefers-color-scheme: light)" srcset="./assets/stats-light.svg" /><img src="./assets/stats.svg" alt="11 client engagements; 6+ industries served; 8-hospital Tableau analytics app; 6 Tableau Next POCs" width="100%" /></picture>
 
 ## 🧭 Summary
-Tableau Developer with 4+ years of BI experience across healthcare, real estate, ed-tech and enterprise, building multi-page analytics apps, executive dashboards and standardized KPI frameworks for business and leadership teams. Delivered Tableau and Tableau Next solutions across 11 client engagements. Hands-on analytics engineering project work with dbt, Databricks/PySpark, Azure Data Factory, Kafka and Airflow; now extending into Snowflake and AWS.
+Tableau Developer with 4+ years of BI experience across healthcare, pharma, real estate and ed-tech. Built and maintained 50+ dashboards used by 40+ stakeholders. Recent client work goes beyond the dashboard: redesigning a PostgreSQL reporting model into a star schema, connecting ERP and CRM sources to Tableau, and building with Tableau Agent and Pulse. Builds tested dbt, Databricks and Kafka pipelines in personal projects.
 
 ## 💼 Experience
 
@@ -25,11 +25,26 @@ Tableau Developer with 4+ years of BI experience across healthcare, real estate,
 <summary><b>Tableau Developer</b> · Kloudrac Group &nbsp; <code>Aug 2025 – Present</code></summary>
 <br>
 
-- Delivered Tableau analytics for **11 client engagements across 6+ industries** (healthcare, pharma, real estate, logistics, manufacturing, renewable energy), owning each from requirements gathering to dashboard handover.
-- Built a **5-page Tableau app** for an 8-hospital doctor-referral program (30K+ field visits, 3.8K referrals, 45+ reps), using drill-through actions, parameters and month-on-month calculations, so leadership could trace performance from network level down to individual reps in one place, supporting hospital-level program reviews.
-- Standardized **6 program KPIs** (engagement rate, conversion, visit compliance, TAT) with definitions documented inside the dashboard, so all 8 hospitals measured performance the same way.
-- Built an **executive revenue and inventory dashboard** for a real-estate business, with quarter-on-quarter comparisons and 5-level sales-hierarchy filters, so management could track revenue against target, unbilled brokerage and unsold stock across 15+ projects from a single view.
-- Built **6 Tableau Next POCs** on Salesforce Data Cloud for manufacturing, real-estate and healthcare prospects, showing agentic analytics and AI-driven insights in client pre-sales.
+- Delivered Tableau analytics for **11 client engagements across 6+ industries**, including 20+ dashboards used by 35+ business users for daily decisions.
+- Cut average report generation time by about 60%, **from 8 minutes to 3**, by optimizing calculated fields, parameters and filters.
+- Built **6 Tableau Next proofs of concept** on Salesforce Data Cloud, contributing to 4 new client pitches.
+- Built a hospital CRM analytics suite (lead conversion, patient funnel, booking revenue, inventory) that showed sales where patients were lost between stages.
+
+**Key client projects** <sub>(clients are not named)</sub>
+
+**Sales reporting data model** · Real estate · `PostgreSQL (Amazon RDS)` `SQL` `Tableau`
+- An existing AWS pipeline loaded 15+ Salesforce extracts, 6 times a day, but the Tableau numbers did not match because the data model was incorrect. Took on correcting the model and the dashboards.
+- Redesigned the PostgreSQL layer into a **star schema**, writing the SQL for 4 fact and 5 dimension tables with **SCD Type 2** on the sales user dimension. Fixed the mismatched numbers at the source and delivered one view with global date filters and a 5-level sales hierarchy.
+
+**ERP and CRM reporting** · Pharma · `Microsoft Navision` `OData` `Salesforce` `Tableau Cloud`
+- The client needed Tableau reporting from 2 source systems, Navision ERP for purchases and Salesforce for sales, but the ERP connection failed on NTLM authentication.
+- Worked with the ERP developer to get a new OData endpoint and resolve the failure, arranged read-only Salesforce access and corrected its table relationships. Delivered **9 dashboard pages** covering purchases, vendors, batch expiry, sales and inventory, now in client use.
+
+**Tableau Agent and Pulse solution** · Real estate · `Tableau Agent` `Tableau Pulse` `Salesforce`
+- A property client wanted to use Tableau Agent on its own sales data. Arranged a read-only Salesforce integration user, then used the agent to create calculations, dashboards and Pulse metrics, and presented a working 6-section sales solution on live client data.
+
+**Doctor-referral analytics app** · Healthcare · `Tableau`
+- An 8-hospital group needed to track its doctor-referral program across field teams. Built a **5-page Tableau app** covering 30K+ visits, 3.8K referrals and 45+ reps, with hospital-to-user drill-down, month-on-month comparison and chatbot outreach tracking. All 8 hospitals now share 6 standardized KPIs in one place.
 
 </details>
 
@@ -37,9 +52,9 @@ Tableau Developer with 4+ years of BI experience across healthcare, real estate,
 <summary><b>Data Analyst</b> · Freelance &nbsp; <code>Sep 2024 – Aug 2025</code></summary>
 <br>
 
-- Delivered analytics projects for clients in Tableau, Power BI, SQL and Excel, covering data cleaning, KPI design and dashboard development.
-- Built revenue, retention and lead-conversion dashboards that moved clients' recurring reporting from manual Excel files to interactive BI.
-- Trained 50+ students and professionals in SQL, Tableau and Power BI.
+- Delivered 9 end-to-end analytics projects across 4 industries in Tableau and Power BI, from data cleaning to dashboards.
+- Moved clients' recurring Excel reports to interactive revenue, retention and lead-conversion dashboards.
+- Trained 20+ professionals and students in SQL, Tableau and Power BI.
 
 </details>
 
@@ -47,8 +62,9 @@ Tableau Developer with 4+ years of BI experience across healthcare, real estate,
 <summary><b>Associate Solution Leader</b> · Brane Enterprises &nbsp; <code>Jan 2024 – Sep 2024</code></summary>
 <br>
 
-- Delivered BI and reporting projects for enterprise stakeholders end to end, from requirements gathering through stakeholder sign-off.
-- Built reusable SQL templates and standardized KPI definitions so business teams reported with consistent metric logic instead of separate spreadsheet calculations.
+- Led BI and reporting projects for 2 enterprise clients, from requirements to stakeholder sign-off.
+- Sped up recurring reports with reusable templates and workflow automation.
+- Standardized KPI definitions into one analytics framework used across 3 departments.
 
 </details>
 
@@ -57,18 +73,17 @@ Tableau Developer with 4+ years of BI experience across healthcare, real estate,
 <br>
 
 **Product Analyst** (Sep 2023 – Dec 2023)
-- Used Mixpanel to analyse onboarding behaviour and identify funnel drop-off points, giving the product team evidence to prioritize experience improvements.
-- Built dashboards tracking DAU, 30-day retention, conversion and feature adoption, giving product and leadership a consolidated view of user activity.
-- Ran funnel and cohort analyses to compare user groups and inform feature prioritisation.
+- Found a 22% drop-off at onboarding in Mixpanel, leading to UX changes.
+- Built dashboards tracking 12K+ daily active users, 30-day retention and conversion, and ran funnel and cohort analyses that informed product decisions.
 
 **Subject Matter Expert** (Jun 2022 – Sep 2023)
-- Mentored 50+ students and professionals in statistics, SQL, Power BI and Tableau; developed practical analytics case studies.
-- Supervised interns through structured guidance and regular progress reviews.
+- Mentored 100+ learners in statistics, SQL, Power BI and Tableau, and created 35+ case studies.
+- Managed 6 interns through structured mentoring and weekly reviews.
 
 </details>
 
 ## 🧩 Work Highlights
-<sub>How the two flagship Kloudrac builds are structured. Anonymised: no client names or data.</sub>
+<sub>How two of the Kloudrac builds are structured. Anonymised: no client names or data.</sub>
 
 <picture><source media="(prefers-color-scheme: light)" srcset="./assets/case-studies-light.svg" /><img src="./assets/case-studies.svg" alt="Anonymised case studies. Healthcare: 5-page Tableau app from a home page with KPI glossary to bird's-eye hospital view, unit comparison and digital outreach, with click-through to rep drill-down. Real estate: executive revenue and sales agreement dashboard linked to pipeline, lead generation and project views, filtered by a 5-level sales hierarchy." width="100%" /></picture>
 
@@ -86,6 +101,28 @@ Tableau Developer with 4+ years of BI experience across healthcare, real estate,
 - **Quality:** 13 dbt models and 18 tests gating GitHub Actions CI, revenue reconciliation, and an idempotency check (re-run the full pipeline and diff the results).
 
 <a href="https://github.com/Jaideepgupta/AtliQ-Commerce-End-to-End-Capstone"><img alt="View Repo" src="https://img.shields.io/badge/View%20Repo-238636?style=for-the-badge&logo=github&logoColor=white" /></a>
+
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+
+#### 🏥 Healthcare Data Platform
+<img alt="Databricks" src="https://img.shields.io/badge/Databricks-21262d?style=flat-square&logo=databricks&logoColor=FF3621" /> <img alt="Delta Lake" src="https://img.shields.io/badge/Delta%20Lake-21262d?style=flat-square" /> <img alt="dbt" src="https://img.shields.io/badge/dbt-21262d?style=flat-square&logo=dbt&logoColor=FF694B" />
+
+Modelled 10 synthetic hospital datasets into a star schema with 24 dbt SQL models and 20 tests, aggregating facts before joins to prevent double counting.
+
+<a href="https://github.com/Jaideepgupta/Healthcare-Data-Platform"><img alt="Repo" src="https://img.shields.io/badge/Repo-238636?style=for-the-badge&logo=github&logoColor=white" /></a>
+
+</td>
+<td width="50%" valign="top">
+
+#### 🤖 Tableau MCP Analytics Assistant
+<img alt="Python" src="https://img.shields.io/badge/Python-21262d?style=flat-square&logo=python&logoColor=3776AB" /> <img alt="MCP" src="https://img.shields.io/badge/MCP-21262d?style=flat-square&logo=modelcontextprotocol&logoColor=white" /> <img alt="Tableau Cloud" src="https://img.shields.io/badge/Tableau%20Cloud-21262d?style=flat-square&logo=tableau&logoColor=1A73E8" /> <img alt="Claude API" src="https://img.shields.io/badge/Claude%20API-21262d?style=flat-square" />
+
+Answers plain-English questions from Tableau's governed data sources through read-only tools, with a golden-answer suite that checks demo results against Tableau.
+
+<a href="https://github.com/Jaideepgupta/tableau-mcp-analytics-assistant"><img alt="Repo" src="https://img.shields.io/badge/Repo-238636?style=for-the-badge&logo=github&logoColor=white" /></a>
 
 </td>
 </tr>
@@ -129,19 +166,19 @@ Analysed ~134K bookings across a 6-table star schema with Pandas (multi-table me
 
 <table>
 <tr><td><b>BI & Visualization</b></td><td>
-<img alt="Tableau" src="https://img.shields.io/badge/Tableau-21262d?style=flat-square&logo=tableau&logoColor=1A73E8" /> <img alt="Tableau Next" src="https://img.shields.io/badge/Tableau%20Next-21262d?style=flat-square&logo=salesforce&logoColor=00A1E0" /> <img alt="Tableau Cloud" src="https://img.shields.io/badge/Tableau%20Cloud-21262d?style=flat-square&logo=tableau&logoColor=1A73E8" /> <img alt="Tableau Pulse" src="https://img.shields.io/badge/Tableau%20Pulse-21262d?style=flat-square&logo=tableau&logoColor=1A73E8" /> <img alt="Power BI" src="https://img.shields.io/badge/Power%20BI-21262d?style=flat-square&logo=powerbi&logoColor=F2C811" /> <img alt="DAX" src="https://img.shields.io/badge/DAX-21262d?style=flat-square" /> <img alt="Excel" src="https://img.shields.io/badge/Excel-21262d?style=flat-square" /> <img alt="Dashboard Design" src="https://img.shields.io/badge/Dashboard%20Design-21262d?style=flat-square" />
+<img alt="Tableau" src="https://img.shields.io/badge/Tableau-21262d?style=flat-square&logo=tableau&logoColor=1A73E8" /> <img alt="Tableau Next" src="https://img.shields.io/badge/Tableau%20Next-21262d?style=flat-square&logo=salesforce&logoColor=00A1E0" /> <img alt="Tableau Cloud" src="https://img.shields.io/badge/Tableau%20Cloud-21262d?style=flat-square&logo=tableau&logoColor=1A73E8" /> <img alt="Tableau Pulse" src="https://img.shields.io/badge/Tableau%20Pulse-21262d?style=flat-square&logo=tableau&logoColor=1A73E8" /> <img alt="Tableau Agent" src="https://img.shields.io/badge/Tableau%20Agent-21262d?style=flat-square&logo=tableau&logoColor=1A73E8" /> <img alt="Tableau Prep" src="https://img.shields.io/badge/Tableau%20Prep-21262d?style=flat-square&logo=tableau&logoColor=1A73E8" /> <img alt="Power BI" src="https://img.shields.io/badge/Power%20BI-21262d?style=flat-square&logo=powerbi&logoColor=F2C811" /> <img alt="DAX" src="https://img.shields.io/badge/DAX-21262d?style=flat-square" /> <img alt="Excel" src="https://img.shields.io/badge/Excel-21262d?style=flat-square" /> <img alt="Dashboard Design" src="https://img.shields.io/badge/Dashboard%20Design-21262d?style=flat-square" />
 </td></tr>
 <tr><td><b>SQL & Data Modelling</b></td><td>
-<img alt="SQL" src="https://img.shields.io/badge/SQL-21262d?style=flat-square&logo=postgresql&logoColor=4169E1" /> <img alt="MySQL" src="https://img.shields.io/badge/MySQL-21262d?style=flat-square&logo=mysql&logoColor=4479A1" /> <img alt="CTEs" src="https://img.shields.io/badge/CTEs-21262d?style=flat-square" /> <img alt="Window Functions" src="https://img.shields.io/badge/Window%20Functions-21262d?style=flat-square" /> <img alt="Dimensional Modelling" src="https://img.shields.io/badge/Dimensional%20Modelling-21262d?style=flat-square" /> <img alt="Star Schema" src="https://img.shields.io/badge/Star%20Schema-21262d?style=flat-square" />
+<img alt="SQL" src="https://img.shields.io/badge/SQL-21262d?style=flat-square&logo=postgresql&logoColor=4169E1" /> <img alt="PostgreSQL" src="https://img.shields.io/badge/PostgreSQL-21262d?style=flat-square&logo=postgresql&logoColor=4169E1" /> <img alt="MySQL" src="https://img.shields.io/badge/MySQL-21262d?style=flat-square&logo=mysql&logoColor=4479A1" /> <img alt="CTEs" src="https://img.shields.io/badge/CTEs-21262d?style=flat-square" /> <img alt="Window Functions" src="https://img.shields.io/badge/Window%20Functions-21262d?style=flat-square" /> <img alt="Dimensional Modelling" src="https://img.shields.io/badge/Dimensional%20Modelling-21262d?style=flat-square" /> <img alt="Star Schema" src="https://img.shields.io/badge/Star%20Schema-21262d?style=flat-square" /> <img alt="SCD Type 2" src="https://img.shields.io/badge/SCD%20Type%202-21262d?style=flat-square" />
 </td></tr>
 <tr><td><b>Analytics Engineering</b></td><td>
 <img alt="dbt" src="https://img.shields.io/badge/dbt-21262d?style=flat-square&logo=dbt&logoColor=FF694B" /> <img alt="ETL/ELT" src="https://img.shields.io/badge/ETL%2FELT-21262d?style=flat-square" /> <img alt="Data Quality Testing" src="https://img.shields.io/badge/Data%20Quality%20Testing-21262d?style=flat-square" /> <img alt="Data Reconciliation" src="https://img.shields.io/badge/Data%20Reconciliation-21262d?style=flat-square" /> <img alt="Git" src="https://img.shields.io/badge/Git-21262d?style=flat-square&logo=git&logoColor=F05032" /> <img alt="GitHub Actions" src="https://img.shields.io/badge/GitHub%20Actions-21262d?style=flat-square&logo=githubactions&logoColor=2088FF" />
 </td></tr>
 <tr><td><b>Data Platforms</b></td><td>
-<img alt="Databricks" src="https://img.shields.io/badge/Databricks-21262d?style=flat-square&logo=databricks&logoColor=FF3621" /> <img alt="PySpark" src="https://img.shields.io/badge/PySpark-21262d?style=flat-square&logo=apachespark&logoColor=E25A1C" /> <img alt="Delta Lake" src="https://img.shields.io/badge/Delta%20Lake-21262d?style=flat-square" /> <img alt="Azure Data Factory" src="https://img.shields.io/badge/Azure%20Data%20Factory-21262d?style=flat-square&logo=microsoftazure&logoColor=0078D4" /> <img alt="Azure SQL" src="https://img.shields.io/badge/Azure%20SQL-21262d?style=flat-square&logo=microsoftazure&logoColor=0078D4" /> <img alt="Microsoft Fabric" src="https://img.shields.io/badge/Microsoft%20Fabric-21262d?style=flat-square" /> <img alt="Apache Kafka" src="https://img.shields.io/badge/Apache%20Kafka-21262d?style=flat-square&logo=apachekafka&logoColor=white" /> <img alt="Apache Airflow" src="https://img.shields.io/badge/Apache%20Airflow-21262d?style=flat-square&logo=apacheairflow&logoColor=017CEE" /> <img alt="Salesforce Data Cloud" src="https://img.shields.io/badge/Salesforce%20Data%20Cloud-21262d?style=flat-square&logo=salesforce&logoColor=00A1E0" />
+<img alt="Databricks" src="https://img.shields.io/badge/Databricks-21262d?style=flat-square&logo=databricks&logoColor=FF3621" /> <img alt="PySpark" src="https://img.shields.io/badge/PySpark-21262d?style=flat-square&logo=apachespark&logoColor=E25A1C" /> <img alt="Delta Lake" src="https://img.shields.io/badge/Delta%20Lake-21262d?style=flat-square" /> <img alt="Azure Data Factory" src="https://img.shields.io/badge/Azure%20Data%20Factory-21262d?style=flat-square&logo=microsoftazure&logoColor=0078D4" /> <img alt="Azure SQL" src="https://img.shields.io/badge/Azure%20SQL-21262d?style=flat-square&logo=microsoftazure&logoColor=0078D4" /> <img alt="Microsoft Fabric" src="https://img.shields.io/badge/Microsoft%20Fabric-21262d?style=flat-square" /> <img alt="Apache Kafka" src="https://img.shields.io/badge/Apache%20Kafka-21262d?style=flat-square&logo=apachekafka&logoColor=white" /> <img alt="Apache Airflow" src="https://img.shields.io/badge/Apache%20Airflow-21262d?style=flat-square&logo=apacheairflow&logoColor=017CEE" /> <img alt="Salesforce Data Cloud" src="https://img.shields.io/badge/Salesforce%20Data%20Cloud-21262d?style=flat-square&logo=salesforce&logoColor=00A1E0" /> <img alt="Amazon RDS" src="https://img.shields.io/badge/Amazon%20RDS-21262d?style=flat-square" /> <img alt="Snowflake" src="https://img.shields.io/badge/Snowflake-21262d?style=flat-square&logo=snowflake&logoColor=29B5E8" />
 </td></tr>
-<tr><td><b>Learning</b></td><td>
-<img alt="Snowflake" src="https://img.shields.io/badge/Snowflake-21262d?style=flat-square&logo=snowflake&logoColor=29B5E8" /> <img alt="AWS S3" src="https://img.shields.io/badge/AWS%20S3-21262d?style=flat-square&logo=amazons3&logoColor=569A31" /> <img alt="Tableau MCP" src="https://img.shields.io/badge/Tableau%20MCP-21262d?style=flat-square&logo=modelcontextprotocol&logoColor=white" />
+<tr><td><b>AI & Integration</b></td><td>
+<img alt="Model Context Protocol (MCP)" src="https://img.shields.io/badge/Model%20Context%20Protocol%20(MCP)-21262d?style=flat-square&logo=modelcontextprotocol&logoColor=white" /> <img alt="Claude API" src="https://img.shields.io/badge/Claude%20API-21262d?style=flat-square" /> <img alt="OData APIs" src="https://img.shields.io/badge/OData%20APIs-21262d?style=flat-square" /> <img alt="Salesforce" src="https://img.shields.io/badge/Salesforce-21262d?style=flat-square&logo=salesforce&logoColor=00A1E0" /> <img alt="Microsoft Navision (ERP)" src="https://img.shields.io/badge/Microsoft%20Navision%20(ERP)-21262d?style=flat-square" />
 </td></tr>
 <tr><td><b>Python</b></td><td>
 <img alt="Python" src="https://img.shields.io/badge/Python-21262d?style=flat-square&logo=python&logoColor=3776AB" /> <img alt="Pandas" src="https://img.shields.io/badge/Pandas-21262d?style=flat-square&logo=pandas&logoColor=white" /> <img alt="NumPy" src="https://img.shields.io/badge/NumPy-21262d?style=flat-square&logo=numpy&logoColor=4DABCF" /> <img alt="scikit-learn" src="https://img.shields.io/badge/scikit--learn-21262d?style=flat-square&logo=scikitlearn&logoColor=F7931E" /> <img alt="Matplotlib" src="https://img.shields.io/badge/Matplotlib-21262d?style=flat-square" /> <img alt="Seaborn" src="https://img.shields.io/badge/Seaborn-21262d?style=flat-square" />
@@ -165,10 +202,14 @@ Analysed ~134K bookings across a 6-table star schema with Pandas (multi-table me
 <td width="50%" valign="top">
 
 **Certifications** (Codebasics)
-- Python: Beginner to Advanced for Data Professionals `2026`
-- Data Engineering Basics for Data Analysts `2026`
-- SQL Beginner to Advanced for Data Professionals `2025`
-- Power BI Data Analytics with Fabric Basics `2025`
+- Python: Beginner to Advanced for Data Professionals `Sep 2026`
+- Soft Skills Bootcamp: Communication, Productivity & Personal Branding `Aug 2026`
+- Data Engineering Basics for Data Analysts `Mar 2026`
+- Microsoft Fabric Mini: For Data Analysts `Aug 2025`
+- Tableau Mini `Aug 2025`
+- SQL Beginner to Advanced for Data Professionals `May 2025`
+- Get Job Ready: Power BI Data Analytics for All Levels (with Fabric Basics) `Jan 2025`
+- Excel: Mother of Business Intelligence `Oct 2024`
 
 </td>
 </tr>

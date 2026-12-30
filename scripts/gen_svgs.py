@@ -85,8 +85,8 @@ def header() -> str:
     body = [frame(W, h)]
     body.append(text(MARGIN + 8, 62, "CURRICULUM VITAE", 12, T["ACCENT"], 700, font=MONO, extra='letter-spacing="2"'))
     body.append(text(MARGIN + 8, 108, "Jaideep Gupta", 42, T["TEXT"], 800))
-    body.append(text(MARGIN + 8, 142, "Tableau Developer · Analytics Engineering", 20, T["ACCENT"], 600))
-    body.append(text(MARGIN + 8, 170, "4+ years of BI across healthcare, real estate, ed-tech and enterprise", 14, T["MUTED"]))
+    body.append(text(MARGIN + 8, 142, "Tableau Developer · Analytics Engineer", 20, T["ACCENT"], 600))
+    body.append(text(MARGIN + 8, 170, "4+ years of BI across healthcare, pharma, real estate and ed-tech", 14, T["MUTED"]))
     body.append(chips(MARGIN + 8, 186, ["Tableau", "Tableau Next", "Power BI", "SQL", "dbt", "Databricks"], size=11.5))
     # decorative mini dashboard: bars + trend line
     bx, by, bw, bh = 700, 52, 252, 126
@@ -105,7 +105,7 @@ def header() -> str:
         pts.append(f"{x + 8},{y - 8:.1f}")
     body.append(f'<polyline points="{" ".join(pts)}" fill="none" stroke="{T["TEXT"]}" stroke-width="1.6" '
                 f'stroke-linejoin="round" opacity="0.55"/>')
-    return svg(h, "\n".join(body), "Jaideep Gupta, Tableau Developer and Analytics Engineering. 4+ years of BI across healthcare, real estate, ed-tech and enterprise.")
+    return svg(h, "\n".join(body), "Jaideep Gupta, Tableau Developer and Analytics Engineer. 4+ years of BI across healthcare, pharma, real estate and ed-tech.")
 
 
 # ---------------------------------------------------------------- stats
